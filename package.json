@@ -1,0 +1,10 @@
+{
+  "name": "on-di-spot-website",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "npx serve . -l $PORT"
+  },
+  "dependencies": {
+    "serve": "latest"
+  }
+}
